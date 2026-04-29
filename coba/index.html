@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- Mengatur encoding karakter -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Supaya responsive -->
+    <title>Tech Conference 2026</title> <!-- Judul tab browser -->
+    <link rel="stylesheet" href="style.css"> <!-- Menghubungkan CSS eksternal -->
+</head>
+<body>
+
+<header>
+    <h1>Tech Conference 2026</h1> <!-- Judul utama website -->
+    <img src="imgg.png" alt="Tech Conference 2026 Logo" width="100"> <!-- Logo acara -->
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#hero">Home</a></li> <!-- Navigasi ke section hero -->
+        <li><a href="#about">About</a></li> <!-- Navigasi ke about -->
+        <li><a href="#registration">Register</a></li> <!-- Navigasi ke form -->
+    </ul>
+</nav>
+
+<main> <!-- Konten utama -->
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <h2>The Future of Technology Starts Here</h2> <!-- Tagline -->
+        <p>Join the biggest tech conference of 2026 and explore innovation, AI, and digital transformation.</p> <!-- Deskripsi singkat -->
+        <a href="#registration" class="btn">Register Now</a> <!-- Tombol CTA -->
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About The Event</h2> <!-- Judul section -->
+
+        <div class="about-container"> <!-- Container flex -->
+            <div>
+                <h3>What is this?</h3>
+                <p>Tech Conference 2026 is a global event bringing together developers, innovators, and tech enthusiasts.</p>
+            </div>
+
+            <div>
+                <h3>Topics</h3>
+                <p>Artificial Intelligence, Web Development, Cybersecurity, and Cloud Computing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTRATION SECTION -->
+    <section id="registration">
+        <h2>Register Now</h2>
+
+        <form action="receive.html" method="post">
+            <!-- Label + input nama -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required> <!-- required = wajib diisi -->
+
+            <!-- Label + input email -->
+            <label for="email">Email</label>
+            <input type="email" id="email" required> <!-- type email = validasi otomatis -->
+
+            <!-- Dropdown kategori -->
+            <label for="category">Participant Category</label>
+            <select id="category" required>
+                <option value="">-- Select --</option>
+                <option>Student</option>
+                <option>Professional</option>
+                <option>General</option>
+            </select>
+
+            <button type="submit">Submit</button> <!-- Tombol kirim -->
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Tech Conference. All rights reserved.</p> <!-- Footer -->
+</footer>
+
+</body>
+</html>

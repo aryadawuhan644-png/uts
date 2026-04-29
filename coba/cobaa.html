@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="Home">
+        <div class="container">
+            <h1>Tech Conference 2026</h1>
+            <img src="foto.png" alt="Tech Conference 2026 Logo" width="150">
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#deskripsi">Deskripsi</a></li>
+            <li><a href="#Form">Register</a></li>
+        </ul>
+    </nav>
+
+    <main> 
+        <section id="deskripsi">
+            <h2>Lomba Desain</h2>
+            <p>Ayo ikuti lomba ini buruan daftar di form registrasi. Join the biggest tech conference of 2026 and explore innovation, AI, and digital transformation.</p>
+        </section>
+
+        <section>
+            <h3 style="color: rgb(6, 6, 15); font-family: Arial, sans-serif; font-size: 20px;">Kualifikasi:
+            <ul>
+                <li>Peserta harus berusia minimal 18 tahun</li>
+                <li>Peserta harus memiliki keterampilan desain dasar</li>
+                <li>Peserta harus mengirimkan portfolio desain</li>
+            </ul></h3>
+        </section>
+
+        <section id="Form">
+            <h3>Register Now</h3>
+            <form action="receive.html" method="post">
+                <label for="name">Nama</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="kategori">Kategori</label>
+                <select id="kategori" name="kategori" required>
+                    <option value="">Pilih Kategori</option>
+                    <option value="web">Desain Web</option>
+                    <option value="mobile">Desain Mobile</option>
+                    <option value="graphic">Desain Grafis</option>
+                </select><br>
+                <button type="submit">Daftar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>@ Arya 2026</footer>
+</body>
+</html>

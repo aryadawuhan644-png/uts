@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    color-scheme: dark;
+    --bg: #020a1e;
+    --surface: rgba(11, 24, 57, 0.95);
+    --surface-strong: rgba(8, 17, 42, 0.96);
+    --border: rgba(255, 255, 255, 0.12);
+    --primary: #1e40af;
+    --primary-light: #3b82f6;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --success: #22c55e;
+    --danger: #f87171;
+    --info: #38bdf8;
+}
+
+body {
+    background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.22), transparent 22%),
+                radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.16), transparent 18%),
+                linear-gradient(180deg, #020613 0%, #040f29 100%);
+    color: var(--text);
+    min-height: 100vh;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.container {
+    max-width: 760px;
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(8, 20, 55, 0.98), rgba(4, 10, 26, 0.98));
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--primary), #0f3b82);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.card-body {
+    background: rgba(7, 16, 38, 0.9);
+}
+
+.card-header h3,
+.card-header h4,
+.card-header h5 {
+    letter-spacing: 0.05em;
+    color: var(--text);
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+.form-label {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.form-text,
+.text-muted {
+    color: var(--muted);
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    border-radius: 0.9rem;
+}
+
+.form-control::placeholder {
+    color: rgba(248, 250, 252, 0.5);
+}
+
+.form-control, .form-control::placeholder {
+    color: var(--text) !important;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(56, 189, 248, 0.8);
+    box-shadow: 0 0 0 0.3rem rgba(56, 189, 248, 0.18);
+    color: var(--text);
+}
+
+.btn-primary,
+.btn-secondary {
+    border: none;
+    border-radius: 0.9rem;
+    padding: 0.9rem 1.25rem;
+    font-weight: 600;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    color: var(--text);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    box-shadow: 0 16px 28px rgba(29, 78, 216, 0.28);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #334155, #1e293b);
+    box-shadow: 0 16px 28px rgba(15, 23, 42, 0.34);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-1px);
+}
+
+.alert {
+    background: rgba(15, 46, 96, 0.95);
+    border: 1px solid rgba(96, 165, 250, 0.18);
+    color: var(--text);
+}
+
+.alert-danger {
+    background: rgba(220, 38, 38, 0.18);
+    border-color: rgba(248, 113, 113, 0.3);
+    color: #f8fafc;
+}
+
+.alert-info {
+    background: rgba(56, 189, 248, 0.16);
+    border-color: rgba(56, 189, 248, 0.32);
+    color: #227cd6;
+}
+
+.table {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    border-radius: 1rem;
+}
+
+.table th,
+.table td {
+    border-color: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.badge {
+    font-size: 0.95rem;
+    padding: 0.6em 0.8em;
+}
+
+.bg-dark-custom {
+    background: #020617 !important;
+}
+
+@media (max-width: 767.98px) {
+    .card-body {
+        padding: 1.4rem;
+    }
+
+    .btn {
+        font-size: 0.95rem;
+    }
+}
+
+.card,
+.card-header,
+.card-body {
+    background: linear-gradient(180deg, rgba(8, 20, 55, 0.98), rgba(3, 9, 23, 0.98)) !important;
+}
+
+.card .card-header {
+    background: linear-gradient(135deg, var(--primary), #0f3b82) !important;
+    color: var(--text) !important;
+}
+
+.card .card-header.bg-light,
+.card .card-header.bg-white,
+.card .card-body.bg-light,
+.card .card-body.bg-white {
+    background: transparent !important;
+    color: var(--text) !important;
+}
+
+.form-control,
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: var(--text) !important;
+    border: 1px solid rgba(148, 163, 184, 0.3) !important;
+}
+
+.alert-danger,
+.alert-info,
+.alert-success,
+.alert-warning {
+    color: #2774c2 !important;
+}
+
+/* Force all text to be light */
+* {
+    color: var(--text) !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, span, div, label, th, td,
+strong, b, em, i,
+a:not(.btn) {
+    color: var(--text) !important;
+}
+
+.btn {
+    color: var(--text) !important;
+}
+
+.table th,
+.table td {
+    color: var(--text) !important;
+    background: transparent !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.table-hover > tbody > tr:hover > * {
+    background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.badge {
+    color: var(--text) !important;
+}

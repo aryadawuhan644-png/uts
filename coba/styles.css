@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    color: white;
+    background-color: #0a192f;
+    text-align: center;
+    padding: 30px;
+    width: 100%;
+    min-height: 200px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    background-color: #193258;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    text-align: center;
+}
+nav ul li {
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+section {
+    color: white;
+    padding: 20px;
+    margin: 20px;
+}
+section h2 {
+    text-align: center;
+    background-color: #0a192f;
+    padding: 20px;
+}
+section p {
+    font-size: 20px;
+    background-color: #0a192f;
+    padding: 20px;
+}
+h3 {
+    color: rgb(0, 0, 0);
+    text-align: left;
+    font-size: 30px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#Form {
+    text-align: center;
+    color: black;
+    padding: 20px;
+}
+form label {
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+}
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin: 15px;
+    border: 1px solid #000000;
+}
+button {
+    padding: 12px;
+    width: 100%;
+    max-width: 500px;
+    margin: 15px;
+    background-color: #0a192f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #112240;
+    color: white;
+}
+@media (max-width: 768px) {
+
+    /* NAV jadi ke bawah */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* SECTION lebih kecil padding */
+    section {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    /* TEXT lebih kecil */
+    section p {
+        font-size: 16px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    /* FORM full layar */
+    input,
+    select,
+    textarea,
+    button {
+        width: 100%;
+    }
+
+}
